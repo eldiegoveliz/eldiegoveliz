@@ -5,6 +5,7 @@ Economics graduate who enjoys researching companies, learning about risk/portfol
 ## Experiments & setups
 
 - portfolio-management: Private for now, public when I'm happy with its results. Tail risk, pairs trading sorter, backtesting, simulations of the model, crisis analysis, and more; I'm having fun with this one.
+- Company-Watch: A cron job that checks new filings for selected companies, then triggers an LLM to generate JSON summaries delivered into a Telegram bot.
 - agent-setup: My personal agents setup combining, skills and experience with them.
 - scripts: Personal utilities to use in different machines.
-- suckless: My desktop configuration and dotfiles
+- suckless: My desktop configuration and dotfiles.
